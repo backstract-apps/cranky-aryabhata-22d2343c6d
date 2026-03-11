@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cranky-aryabhata-22d2343c6d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: cranky-aryabhata-22d2343c6d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
